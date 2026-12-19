@@ -22,9 +22,10 @@ process.stdout.write(JSON.stringify(cleaned));
 
 
 def main():
+    """Write the entry program text to the harness output file."""
     os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as handle:
-        handle.write(ENTRY)
+    with open("/output/entry.txt", "w", encoding="utf-8", newline="\n") as output_file:
+        output_file.write(ENTRY)
 
 
 if __name__ == "__main__":
